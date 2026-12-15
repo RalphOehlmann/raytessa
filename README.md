@@ -8,7 +8,7 @@
 
 ## Testversion und RAYTESSA PRO
 
-- **Testversion:** alle Funktionen, Export bis 2400 Pixel (lange Seite) mit Wasserzeichen.
+- **Testversion:** alle Funktionen. Das Beispielbild lässt sich in voller Größe ohne Wasserzeichen exportieren; eigene Bilder tragen einen Testversions-Hinweis und lassen sich bis 1200 Pixel (lange Seite) exportieren.
 - **RAYTESSA PRO:** unbegrenzte Vollversion ohne Wasserzeichen, Export bis 8000 Pixel. Die Freischaltung erfolgt mit einem persönlichen Lizenzcode. Früher ausgegebene PRISMA-Codes gelten weiter.
 
 Lizenz erwerben und Kontakt: https://www.oehlmann-photography.de
@@ -32,7 +32,7 @@ Dies ist keine Open-Source-Software. Der Quelltext ist zwar öffentlich einsehba
 
 ## Trial version and RAYTESSA PRO
 
-- **Trial version:** all functions, export up to 2400 pixels (long side) with watermark.
+- **Trial version:** all functions. The sample image can be exported at full size without a watermark; your own images carry a trial notice and can be exported up to 1200 pixels (long side).
 - **RAYTESSA PRO:** unlimited full version without watermark, export up to 8000 pixels, activated with a personal licence code. PRISMA codes issued earlier remain valid.
 
 Licences and contact: https://www.oehlmann-photography.de

@@ -11,8 +11,9 @@ ALLE RECHTE VORBEHALTEN.
    Bearbeitungsrechte am Quelltext ein.
 
 2. Testversion: Jede Person darf das Programm unter der veröffentlichten
-   Adresse unentgeltlich nutzen. Mit der Testversion erstellte Bilder tragen
-   ein Wasserzeichen und sind auf 2400 Pixel (lange Seite) begrenzt; sie
+   Adresse unentgeltlich nutzen. Mit der Testversion aus eigenen Fotos erstellte
+   Bilder tragen ein Wasserzeichen und sind auf 1200 Pixel (lange Seite)
+   begrenzt; sie
    dürfen für private und nicht-kommerzielle Zwecke verwendet werden,
    sofern das Wasserzeichen erhalten bleibt.
 

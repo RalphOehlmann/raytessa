@@ -11,8 +11,8 @@ version in LICENSE.txt prevails.)
    and grants no rights to use or modify the source code.
 
 2. Trial version: anyone may use the program free of charge at the published
-   address. Images created with the trial version carry a watermark and are
-   limited to 2400 pixels (long side); they may be used for private and
+   address. Images created from your own photos with the trial version carry a
+   watermark and are limited to 1200 pixels (long side); they may be used for private and
    non-commercial purposes provided the watermark is retained.
 
 3. RAYTESSA PRO: by purchasing a personal licence code (including a
